@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmad Munir Khan | Web Developer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./Css & Js/style.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="bg-orb orb1"></div>
+    <div class="bg-orb orb2"></div>
+    <div class="bg-orb orb3"></div>
+
+    <nav>
+      <img src="./Files/Ahadi.png" class="logo"></img>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a href="#skills" onclick="closeMenu()">Skills</a>
+      <a href="#projects" onclick="closeMenu()">Projects</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <div style="position: relative; z-index: 1">
+      <section id="home" style="max-width: 1200px; margin: 0 auto">
+        <div class="hero">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <div class="dot"></div>
+              Available for Work
+            </div>
+            <h1>
+              Hi, I'm
+              <span class="name">Ahmad Munir Ahadi</span>
+            </h1>
+            <div class="hero-title">Full-stack Web Developer</div>
+            <p>
+              A passionate web developer specializing in HTML, CSS,TailwindCSS, JavaScript and
+              React. I build modern, responsive, and engaging
+              user interfaces that deliver exceptional user experiences.
+            </p>
+            <div class="hero-btns">
+              <a href="#projects" class="btn-primary">View Projects</a>
+              <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div style="position: relative">
+              <div class="avatar-ring">
+                <img src="./Files/MNR.jpg" class="avatar-inner"></img>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-bar">
+          <div class="stat">
+            <div class="stat-num" data-count="20">0</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <div class="stat-num" data-count="10">0</div>
+            <div class="stat-label">Technologies Learned</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <div class="stat-num" data-count="2">0</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <div class="stat-num" data-count="100">0</div>
+            <div class="stat-label">Commitment</div>
+          </div>
+        </div>
+
+        <div class="scroll-indicator">
+          <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+          Scroll Down
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" style="max-width: 1200px; margin: 0 auto">
+        <div class="section-label">Get to Know Me</div>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-line"></div>
+        <div class="about-wrap">
+          <div class="about-img-wrap">
+            <img src="./Files/MNR.jpg" class="about-img"></img>
+          </div>
+          <div class="about-text">
+            <p>
+              Hi! I'm Ahmad Munir Ahadi, a passionate web developer focused on
+              frontend and backend development. I love building beautiful, responsive
+              interfaces with outstanding user experiences.
+            </p>
+            <p>
+              On the frontend, I work with HTML, CSS, Bootstrap, Flexbox,
+              TailwindCSS, JavaScript and React. I've also fully mastered MySQL
+              and I'm currently starting my journey into Node.js and backend
+              development.
+            </p>
+            <p>
+              My goal is to become a professional full-stack developer and build
+              real, impactful projects. I'm open to both employment
+              opportunities and freelance collaborations.
+            </p>
+            <div class="about-tags">
+              <span class="about-tag">💡 Creative</span>
+              <span class="about-tag">📚 Fast Learner</span>
+              <span class="about-tag">🤝 Team Player</span>
+              <span class="about-tag">⚡ Energetic</span>
+              <span class="about-tag">🎯 Goal-Oriented</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" style="max-width: 1200px; margin: 0 auto">
+        <div class="section-label">My Skills</div>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="section-line"></div>
+
+        <div class="tech-boxes">
+          <!-- Frontend Box -->
+          <div class="tech-box frontend-box">
+            <div class="tech-box-top">
+              <div class="tech-box-icon">🎨</div>
+              <div class="tech-box-title">Frontend Development</div>
+            </div>
+            <div class="tech-items">
+              <div class="tech-item">
+                <div class="tech-item-row">
+                  <span class="tech-item-name">HTML5 / CSS3</span>
+                  <span class="tech-item-pct">95%</span>
+                </div>
+                <div class="tech-item-bar-wrap">
+                  <div class="tech-item-bar" style="--w: 95%"></div>
+                </div>
+              </div>
+              <div class="tech-item">
+                <div class="tech-item-row">
+                  <span class="tech-item-name">Bootstrap & Flexbox</span>
+                  <span class="tech-item-pct">90%</span>
+                </div>
+                <div class="tech-item-bar-wrap">
+                  <div class="tech-item-bar" style="--w: 90%"></div>
+                </div>
+              </div>
+              <div class="tech-item">
+                <div class="tech-item-row">
+                  <span class="tech-item-name">TailwindCSS</span>
+                  <span class="tech-item-pct">90%</span>
+                </div>
+                <div class="tech-item-bar-wrap">
+                  <div class="tech-item-bar" style="--w: 90%"></div>
+                </div>
+              </div>
+              <div class="tech-item">
+                <div class="tech-item-row">
+                  <span class="tech-item-name">JavaScript</span>
+                  <span class="tech-item-pct">85%</span>
+                </div>
+                <div class="tech-item-bar-wrap">
+                  <div class="tech-item-bar" style="--w: 85%"></div>
+                </div>
+              </div>
+              <div class="tech-item">
+                <div class="tech-item-row">
+                  <span class="tech-item-name">React</span>
+                  <span class="tech-item-pct">80%</span>
+                </div>
+                <div class="tech-item-bar-wrap">
+                  <div class="tech-item-bar" style="--w: 80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend Box -->
+          <div class="tech-box backend-box">
+            <div class="tech-box-top">
+              <div class="tech-box-icon">⚙️</div>
+              <div class="tech-box-title">Backend Development</div>
+            </div>
+            <div class="tech-items">
+              <div class="tech-item">
+                <div class="tech-item-row">
+                  <span class="tech-item-name">MySQL</span>
+                  <span class="tech-item-pct backend-pct">88%</span>
+                </div>
+                <div class="tech-item-bar-wrap">
+                  <div class="tech-item-bar backend-bar" style="--w: 88%"></div>
+                </div>
+              </div>
+              <div class="tech-item">
+                <div class="tech-item-row">
+                  <span class="tech-item-name">Node.js</span>
+                  <span class="tech-item-pct backend-pct">Learning</span>
+                </div>
+                <div class="tech-item-bar-wrap">
+                  <div class="tech-item-bar backend-bar" style="--w: 25%"></div>
+                </div>
+              </div>
+              <div class="tech-item">
+                <div class="tech-item-row">
+                  <span class="tech-item-name">Express.js</span>
+                  <span class="tech-item-pct backend-pct">Coming Soon</span>
+                </div>
+                <div class="tech-item-bar-wrap">
+                  <div class="tech-item-bar backend-bar" style="--w: 10%"></div>
+                </div>
+              </div>
+              <div class="tech-item">
+                <div class="tech-item-row">
+                  <span class="tech-item-name">PostgreSQL</span>
+                  <span class="tech-item-pct backend-pct">Coming Soon</span>
+                </div>
+                <div class="tech-item-bar-wrap">
+                  <div class="tech-item-bar backend-bar" style="--w: 10%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" style="max-width: 1200px; margin: 0 auto">
+        <div class="section-label">My Work</div>
+        <h2 class="section-title">My Projects</h2>
+        <div class="section-line"></div>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <img src="./Files/html 1.png" class="project-thumb p1"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <div class="project-name">Simple Page</div>
+              <div class="project-desc">
+                A complete Simple Page and modern UI.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+          <div class="project-card">
+            <img src="./Files/html 2.png" class="project-thumb p2"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <div class="project-name">Resturant Project</div>
+              <div class="project-desc">
+                Resturant Project with charts, Food tables, and online system.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+          <div class="project-card">
+            <img src="./Files/html 3.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <div class="project-name">Simple Login Form</div>
+              <div class="project-desc">
+                Create simple login form.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/html 4.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <div class="project-name">Advance Login Form</div>
+              <div class="project-desc">
+                Create advance login form.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/html 5.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <div class="project-name">My Simple Portfolio</div>
+              <div class="project-desc">
+                Create My simple portfolio with HTML and CSS.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/html 6.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <div class="project-name">Snow Man Project</div>
+              <div class="project-desc">
+                Very funny Snow man with HTML and CSS.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/html 7.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <div class="project-name">Our School Website</div>
+              <div class="project-desc">
+                I create an official and responsive Website for our school.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/js 1.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-name">Keyboard Project</div>
+              <div class="project-desc">
+                Keyboard with js.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/js 2.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-name">Analog Clock</div>
+              <div class="project-desc">
+                Analog Clock with Js, get time now.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/js 3.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-name">To Do List</div>
+              <div class="project-desc">
+                To Do List every day works.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/js 4.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-name">Calculator</div>
+              <div class="project-desc">
+                Calculatro performing mathematical calculation.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/js 5.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-name">Weather App</div>
+              <div class="project-desc">
+                Weather display app using API with responsive design
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/js 6.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-name">Alarm Clock</div>
+              <div class="project-desc">
+                Alarm every time you want.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/js 7.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-name">Paint App</div>
+              <div class="project-desc">
+                Drawing whatever you want.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/react 1.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">React</span>
+              </div>
+              <div class="project-name">Calculator with React</div>
+              <div class="project-desc">
+                Calculatro performing mathematical calculation.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/react 2.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">React</span>
+              </div>
+              <div class="project-name">Educational Website</div>
+              <div class="project-desc">
+                Education Courses Font-end and Back_end.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/react 3.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">React</span>
+              </div>
+              <div class="project-name">Articles Website</div>
+              <div class="project-desc">
+                Read articels ,add articels and delete articles with admin panel.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="./Files/react 4.png" class="project-thumb p3"></img>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">React</span>
+              </div>
+              <div class="project-name">Resturant with React</div>
+              <div class="project-desc">
+                Resturant Project with charts, Food tables, and online system.
+              </div>
+              <a href="#" class="project-link">← See Project</a>
+            </div>
+          </div>
+          
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" style="max-width: 1200px; margin: 0 auto">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-line"></div>
+
+        <div class="contact-wrap">
+          <div class="contact-info">
+            <p>
+              I’m open to Frontend and Full-stack projects. If you have a project in mind or want to collaborate, I’d love to get in touch!
+            </p>
+            <div class="contact-links">
+              <a href="mailto:ahmad@example.com" class="contact-item">
+                <div class="contact-icon"><img src="./Files/email.png"></div>
+                <div class="contact-text">
+                  ahmadmunirahadi5@gmail.com
+                  <span>Email</span>
+                </div>
+              </a>
+              <a href="#" class="contact-item">
+                <div class="contact-icon"><img src="./Files/linkedin.png"></div>
+                <div class="contact-text">
+                  Ahmad Munir Khan
+                  <span>Linkedin</span>
+                </div>
+              </a>
+              <a href="#" class="contact-item">
+                <div class="contact-icon"><img src="./Files/github.png"></div>
+                <div class="contact-text">
+                  https://github.com/Eng-Ahadi
+                  <span>GitHub</span>
+                </div>
+              </a>
+              <a href="#" class="contact-item">
+                <div class="contact-icon"><img src="./Files/whatsapp.png"></div>
+                <div class="contact-text">
+                  +93774395567
+                  <span>Whatsapp</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Ex: Ahmad" />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="example@gmail.com" />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Write your Message..."></textarea>
+            </div>
+            <button class="btn-primary" style="width: 100%; text-align: center">
+                Send Message!
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>Create by <span>Ahmad Munir Ahadi</span> | 2026</footer>
+
+    <script src="./Css & Js/script.js"></script>
+  </body>
+</html>
+
