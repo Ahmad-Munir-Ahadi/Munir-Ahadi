@@ -10,16 +10,11 @@
   --card: rgba(10, 37, 64, 0.7);
 }
 
-@font-face {
-  font-family: protfolio;
-  src: url(../fonts/GLECB.TTF);
-}
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: portfolio;
+  font-family: Fredoka;
 }
 
 html {
@@ -664,6 +659,10 @@ section {
 /* Projects */
 #projects {
   padding-top: 80px;
+}
+
+#projects .js{
+  margin-bottom: 10px;
 }
 
 .projects-grid {
